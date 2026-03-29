@@ -33,3 +33,12 @@ with open("minhas_tarefas.txt", "w") as arquivo:
         arquivo.write(tarefa + "\n")
 
 print("Tudo salvo no seu computador com sucesso!")
+
+def exibir_tarefa(lista_de_tarefas):
+    print("--- SUAS TAREFAS DO DIA ---")
+    for tarefa in lista_de_tarefas:
+        print(f"Você tem a seguinte tarefa: {tarefa}")
+
+minhas_tarefas = ["Comprar Leite", "Pagar Contas", "Estudar Python"]
+
+exibir_tarefa(minhas_tarefas)
