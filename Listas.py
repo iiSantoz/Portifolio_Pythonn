@@ -3,6 +3,17 @@ print("Dica: Digite 'sair' a qualquer momento para encerrar.\n")
 
 tarefas = []
 
+try:
+    with open("minhas_tarefas.txt", "r") as arquivo:
+        for linha in arquivo:
+            tarefa_limpa = linha.strip()
+            tarefas.append(tarefa_limpa)
+
+    print(f"Sucesso! Carregamos {len(tarefas)} tarefas antigas.\n")
+
+except FileNotFoundError:
+    print("Nenhum arquivo antigo encontrado. Começando do zero!\n")
+
 while True:
     nova_tarefa = input("Digite a tarefa: ")
     if nova_tarefa == 'sair':
